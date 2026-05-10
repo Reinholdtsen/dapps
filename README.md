@@ -10,7 +10,7 @@ Cloudflare Workers and IPFS.
 
 - `public/index.html` — landing page with links to each dapp
 - `public/notable/index.html` — mint a `1xETH` ERC-20 via the Notable
-  prototype on mainnet (`0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080`)
+  prototype on Arbitrum (`0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080`)
 
 ## Local dev
 

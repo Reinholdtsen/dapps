@@ -111,9 +111,10 @@
 
   <p class="meta">
     prototype:
-    <a href="https://etherscan.io/address/0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080" target="_blank" rel="noopener">
+    <a href="https://arbiscan.io/address/0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080" target="_blank" rel="noopener">
       0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080
     </a>
+    <span> · arbitrum</span>
   </p>
 </main>
 
@@ -122,7 +123,7 @@ import {
   createPublicClient, createWalletClient, custom, http,
   getContract, getAddress
 } from 'https://esm.sh/viem@2.21.0';
-import { mainnet } from 'https://esm.sh/viem@2.21.0/chains';
+import { arbitrum } from 'https://esm.sh/viem@2.21.0/chains';
 
 const NOTABLE = '0x3131cE680E5Dd6d3fCF4BB3942186B49f7330080';
 
@@ -143,8 +144,8 @@ const ABI = [
 ];
 
 const publicClient = createPublicClient({
-  chain: mainnet,
-  transport: http('https://cloudflare-eth.com'),
+  chain: arbitrum,
+  transport: http('https://arb1.arbitrum.io/rpc'),
 });
 
 let walletClient = null;
@@ -168,7 +169,7 @@ $('connect').addEventListener('click', async () => {
     return;
   }
   try {
-    walletClient = createWalletClient({ chain: mainnet, transport: custom(window.ethereum) });
+    walletClient = createWalletClient({ chain: arbitrum, transport: custom(window.ethereum) });
     const [addr] = await walletClient.requestAddresses();
     account = addr;
     $('account').textContent = shortAddr(addr);
@@ -213,7 +214,7 @@ $('issue').addEventListener('click', async () => {
       address: NOTABLE, abi: ABI, functionName: 'issued', args: [name],
     });
     show(
-      `tx:     https://etherscan.io/tx/${receipt.transactionHash}\n` +
+      `tx:     https://arbiscan.io/tx/${receipt.transactionHash}\n` +
       `block:  ${receipt.blockNumber}\n` +
       `status: ${receipt.status}\n` +
       `token:  ${predicted}`
