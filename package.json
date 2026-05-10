@@ -1,0 +1,13 @@
+{
+  "name": "uniteum-dapps",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "ipfs": "ipfs add -r --cid-version=1 public"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
