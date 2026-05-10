@@ -1,0 +1,32 @@
+{
+  "folders": [
+    {
+      "name": "dapps",
+      "path": "."
+    },
+    {
+      "name": "unispring",
+      "path": "../unispring"
+    },
+    {
+      "name": "lepton",
+      "path": "../lepton"
+    },
+    {
+      "name": "locale",
+      "path": "../locale"
+    },
+    {
+      "name": "uniswap-lookup",
+      "path": "../uniswap-lookup"
+    },
+    {
+      "name": "docs",
+      "path": "../docs"
+    },
+    {
+      "name": "crucible",
+      "path": "../crucible"
+    }
+  ]
+}
